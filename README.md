@@ -26,7 +26,7 @@
 const shohan = {
   role: 'Full-Stack & AI Engineer, UI/UX Designer',
   location: 'Dhaka, Bangladesh',
-  experience: '4+ years building production SaaS',
+  experience: '4 years building production SaaS',
   focus: 'LLM features that survive real users, and the guard rails around them',
   approach: 'own the product end to end: interface, API, data model, deploy',
   education: {
@@ -54,7 +54,7 @@ const shohan = {
 
 <pre>
 2025 - now    Software Engineer    <a href="https://www.genesysoftwares.com/">Genesys Software</a>
-2023 - 2024   Frontend Developer   <a href="https://icebreakers.tech/">Icebreakers</a>
+2023 - 2024   Frontend Developer   <a href="https://www.icebreakers.tech/">Icebreakers</a>
 2023          Web Developer        <a href="https://texiumsolutions.com/">Texium Solutions</a>, USA (remote)
 </pre>
 
@@ -83,7 +83,7 @@ const shohan = {
 <td width="50%" valign="top">
 
 **[Rooktoo](https://rooktoo.vercel.app)** &nbsp;<sub>AI, web and mobile</sub><br>
-A blood donation platform with an AI assistant on Gemini function calling: 9 tools, streamed replies, and access kept to least privilege behind auth and rate limits.<br>
+A blood donation platform with an AI assistant on Gemini function calling: 11 tools, streamed replies, and access kept to least privilege behind auth and rate limits.<br>
 <sub>`TanStack Start` `Convex` `Gemini` `WorkOS` `Expo`</sub>
 
 </td>
