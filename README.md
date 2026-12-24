@@ -33,7 +33,7 @@ const shohan = {
     degree: 'BSc in Computer Science and Engineering',
     university: 'American International University-Bangladesh',
     cgpa: '3.85 / 4.00',
-    graduated: 2024,
+    graduated: 2025,
     honors: [
       'Magna Cum Laude, for academic excellence',
       "Dean's List, every regular semester",
